@@ -1,0 +1,9 @@
+arr = [10, 4, 2, 99, 23, 56]
+
+# Remove the largest element and find the max again
+largest = max(arr)
+arr.remove(largest)
+second_largest = max(arr)
+
+print("Second largest element)
+print(second_largest)
